@@ -1,0 +1,14 @@
+C:\Users\Koushik\Desktop\DotnetApp\bin\Release\net10.0\DotnetApp.exe
+C:\Users\Koushik\Desktop\DotnetApp\bin\Release\net10.0\DotnetApp.deps.json
+C:\Users\Koushik\Desktop\DotnetApp\bin\Release\net10.0\DotnetApp.runtimeconfig.json
+C:\Users\Koushik\Desktop\DotnetApp\bin\Release\net10.0\DotnetApp.dll
+C:\Users\Koushik\Desktop\DotnetApp\bin\Release\net10.0\DotnetApp.pdb
+C:\Users\Koushik\Desktop\DotnetApp\obj\Release\net10.0\DotnetApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Koushik\Desktop\DotnetApp\obj\Release\net10.0\DotnetApp.AssemblyInfoInputs.cache
+C:\Users\Koushik\Desktop\DotnetApp\obj\Release\net10.0\DotnetApp.AssemblyInfo.cs
+C:\Users\Koushik\Desktop\DotnetApp\obj\Release\net10.0\DotnetApp.csproj.CoreCompileInputs.cache
+C:\Users\Koushik\Desktop\DotnetApp\obj\Release\net10.0\DotnetApp.dll
+C:\Users\Koushik\Desktop\DotnetApp\obj\Release\net10.0\refint\DotnetApp.dll
+C:\Users\Koushik\Desktop\DotnetApp\obj\Release\net10.0\DotnetApp.pdb
+C:\Users\Koushik\Desktop\DotnetApp\obj\Release\net10.0\DotnetApp.genruntimeconfig.cache
+C:\Users\Koushik\Desktop\DotnetApp\obj\Release\net10.0\ref\DotnetApp.dll

@@ -1,0 +1,5 @@
+C:\Users\Koushik\Desktop\DotnetApp\publish\DotnetApp.exe
+C:\Users\Koushik\Desktop\DotnetApp\publish\DotnetApp.dll
+C:\Users\Koushik\Desktop\DotnetApp\publish\DotnetApp.deps.json
+C:\Users\Koushik\Desktop\DotnetApp\publish\DotnetApp.runtimeconfig.json
+C:\Users\Koushik\Desktop\DotnetApp\publish\DotnetApp.pdb
